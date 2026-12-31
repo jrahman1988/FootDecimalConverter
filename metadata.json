@@ -1,0 +1,6 @@
+{
+  "name": "FootDecimalConverter",
+  "description": "Convert feet, inches, and fractions into decimal feet and perform addition, subtraction, multiplication, and division with architectural precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
